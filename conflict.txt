@@ -1,3 +1,2 @@
 Line from main
 Line from merge-branch
-Line from main
